@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DadzieTech - Master Programming Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">💻 Dadzie Tech</a>
+            <ul class="nav-links">
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#snippets">Snippets</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle dark mode">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Master Programming Skills</h1>
+        <p>Learn HTML, CSS, JavaScript, Python, Java, React, and more. Interactive lessons for beginners developers.</p>
+        <div class="cta-buttons">
+            <button class="btn btn-primary" onclick="document.querySelector('#courses').scrollIntoView({behavior: 'smooth'})">Start Learning</button>
+            <button class="btn btn-secondary" onclick="alert('Coming soon!')">Watch Tutorials</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search courses...">
+                <button onclick="filterCourses()">Search</button>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <section id="features">
+            <h2>Why Choose Dadzie Tech?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Interactive Editor</h3>
+                    <p>Code directly in your browser with instant feedback and live previews.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📚</div>
+                    <h3>Structured Lessons</h3>
+                    <p>Comprehensive lessons from basics to advanced topics with clear explanations.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✅</div>
+                    <h3>Hands-on Exercises</h3>
+                    <p>Practice with real-world problems and get instant feedback on your solutions.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Progress Tracking</h3>
+                    <p>Track your learning journey with badges, certificates, and achievement milestones.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎥</div>
+                    <h3>Video Tutorials</h3>
+                    <p>Learn from video content demonstrating key concepts and best practices.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌙</div>
+                    <h3>Dark Mode</h3>
+                    <p>Comfortable learning experience with a beautiful dark mode theme.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <div class="courses-grid" id="coursesGrid">
+                <!-- Course cards will be generated here -->
+            </div>
+        </section>
+
+        <!-- Code Snippets Section -->
+        <section id="snippets">
+            <h2>Code Snippets Library</h2>
+            <div class="snippets-grid">
+                <!-- Snippet 1: JavaScript -->
+                <div class="snippet-card">
+                    <div class="snippet-header">
+                        JavaScript - Arrow Function
+                        <button class="copy-btn" onclick="copySnippet(this)">Copy</button>
+                    </div>
+                    <div class="snippet-code">
+                        <code>// Arrow function example
+const greet = (name) => {
+  return `Hello, ${name}!`;
+};
+
+console.log(greet('Developer'));</code>
+                    </div>
+                </div>
+
+                <!-- Snippet 2: Python -->
+                <div class="snippet-card">
+                    <div class="snippet-header">
+                        Python - List Comprehension
+                        <button class="copy-btn" onclick="copySnippet(this)">Copy</button>
+                    </div>
+                    <div class="snippet-code">
+                        <code># List comprehension example
+squares = [x**2 for x in range(10)]
+print(squares)
+# Output: [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]</code>
+                    </div>
+                </div>
+
+                <!-- Snippet 3: CSS -->
+                <div class="snippet-card">
+                    <div class="snippet-header">
+                        CSS - Flexbox Layout
+                        <button class="copy-btn" onclick="copySnippet(this)">Copy</button>
+                    </div>
+                    <div class="snippet-code">
+                        <code>.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">🎨</div>
+                    <h3>Build a Portfolio Website</h3>
+                    <p>Create a stunning personal portfolio using HTML, CSS, and JavaScript to showcase your work.</p>
+                    <div class="course-meta">
+                        <span>5-8 hours</span>
+                        <span class="difficulty intermediate">Intermediate</span>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🛒</div>
+                    <h3>E-Commerce Site</h3>
+                    <p>Build a functional e-commerce platform with product catalog, cart, and checkout using React.</p>
+                    <div class="course-meta">
+                        <span>10-15 hours</span>
+                        <span class="difficulty advanced">Advanced</span>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🎮</div>
+                    <h3>JavaScript Game Development</h3>
+                    <p>Create interactive games using JavaScript and HTML5 Canvas with animations and physics.</p>
+                    <div class="course-meta">
+                        <span>8-10 hours</span>
+                        <span class="difficulty advanced">Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <div class="chat-bubble" id="chatBubble" onclick="toggleChatWindow()" title="Chat with Dadzie Tech AI"></div>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h3>Dadzie Tech AI</h3>
+                <button class="chat-close" onclick="toggleChatWindow()">×</button>
+            </div>
+            <div class="chat-messages" id="chatMessages"></div>
+            <div class="chat-input-area">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Ask me anything..." onkeypress="handleChatKeyPress(event)">
+                <button class="chat-send-btn" id="chatSendBtn" onclick="sendChatMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#snippets">Snippets</a>
+                <a href="#projects">Projects</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+            <p>&copy; 2026 Dadzie Tech. All rights reserved. Made with love❤️ for developers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
